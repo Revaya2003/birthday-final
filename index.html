@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="music" loop preload="auto">
+  <source src="assets/lagu.mp3">
+</audio>
+
+<div id="opening">
+  <h1 id="openingText"></h1>
+  <button onclick="start()">Buka</button>
+</div>
+
+<div id="main" class="hidden">
+
+<section>
+  <h2>Hari ini tentang kamu ❤️</h2>
+  <p id="mainText"></p>
+</section>
+
+<section>
+  <h2>Hal yang aku suka dari kamu</h2>
+  <p id="loveText"></p>
+  <button onclick="nextLove()">Klik lagi</button>
+</section>
+
+<section>
+  <h2>Kalau kamu lagi...</h2>
+  <button onclick="setMood('happy')">😆 Bahagia</button>
+  <button onclick="setMood('tired')">😴 Capek</button>
+  <button onclick="setMood('sad')">🥲 Sedih</button>
+  <p id="moodText"></p>
+</section>
+
+<section>
+  <h2>Sedikit potongan kamu dan kita</h2>
+  <div class="gallery">
+    <img src="assets/foto1.jpeg" alt="foto kamu">
+    <img src="assets/foto2.jpeg" alt="foto kita">
+  </div>
+</section>
+
+<section>
+  <h2>Pesan aku</h2>
+  <p class="final">
+    Aku harap kamu selalu nemuin alasan buat senyum,  
+    dan kalau suatu hari kamu capek,  
+    aku pengen jadi tempat kamu pulang.  
+
+    Happy birthday ya ❤️
+  </p>
+</section>
+
+<section>
+  <h2>Ini buat kamu</h2>
+  <video id="myVideo" controls>
+    <source src="assets/video.mp4">
+  </video>
+</section>
+
+<section>
+  <h2 id="ending"></h2>
+</section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
